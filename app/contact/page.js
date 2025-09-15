@@ -1,6 +1,6 @@
 "use client";
 
-export default function ContactSection() {
+export default function Contact() {
   return (
     <section
       id="contact"
